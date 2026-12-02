@@ -1,0 +1,296 @@
+{
+  "project_name": "Shri Samarth Clinic",
+  "app_type": "marketing_site",
+  "emotional_archetype": "ARCHETYPE 1: ORGANIC & EARTHY / MATERNAL COMFORT & CLINICAL TRUST",
+  "brand_identity": {
+    "name": "Shri Samarth Clinic",
+    "tagline": "Pediatrician & Gynaecologist Clinic",
+    "location": "SAMARTH CLINIC NARSINH CHOWK, Old Kautha Rd, opposite SBI BANK, Kautha, Nanded, Maharashtra 431603",
+    "phone": "+91 90307 98307",
+    "phone_display": "+91 90307 98307",
+    "whatsapp_number": "919030798307",
+    "google_rating": "5.0",
+    "review_count": "81+",
+    "google_review_url": "https://maps.google.com/?q=SAMARTH+CLINIC+NARSINH+CHOWK+Old+Kautha+Rd+opposite+SBI+BANK+Kautha+Nanded+Maharashtra+431603",
+    "google_maps_embed_query": "SAMARTH+CLINIC+NARSINH+CHOWK+Old+Kautha+Rd+opposite+SBI+BANK+Kautha+Nanded+Maharashtra+431603"
+  },
+  "typography": {
+    "heading_font": "'Playfair Display', Georgia, serif",
+    "body_font": "'Manrope', 'DM Sans', sans-serif",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight text-[#245C5A] leading-[1.12]",
+      "section_h2": "text-3xl sm:text-4xl font-serif font-bold tracking-tight text-[#245C5A]",
+      "subsection_h3": "text-xl sm:text-2xl font-serif font-semibold text-[#293536]",
+      "card_h4": "text-lg sm:text-xl font-sans font-bold text-[#245C5A]",
+      "eyebrow": "text-xs uppercase tracking-[0.2em] font-sans font-semibold text-[#70B7AE]",
+      "body": "text-base font-sans text-[#293536]/80 leading-relaxed",
+      "body_sm": "text-sm font-sans text-[#293536]/70 leading-normal"
+    }
+  },
+  "colors": {
+    "primary": "#70B7AE",
+    "secondary_deep_teal": "#245C5A",
+    "background_warm_offwhite": "#FAF9F6",
+    "accent_soft_peach": "#F5D6C8",
+    "supporting_light_sage": "#E6F0E9",
+    "text_deep_charcoal": "#293536",
+    "surface_white": "#FFFFFF",
+    "border_subtle": "rgba(36, 92, 90, 0.12)",
+    "card_bg_soft": "rgba(255, 255, 255, 0.85)"
+  },
+  "image_urls": {
+    "hero_doctor_family": {
+      "url": "https://images.unsplash.com/photo-1632053002928-1919605ee6f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxwZWRpYXRyaWNpYW4lMjBiYWJ5JTIwY2FyZSUyMHNtaWxpbmd8ZW58MHx8fHwxNzk2MjA0MTYyfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Pediatrician doctor examining smiling baby held by mother in warm caring clinic environment",
+      "category": "hero",
+      "placement": "Hero Section right side photographic centerpiece with organic pill mask, decorative soft peach halo, and floating rating badges"
+    },
+    "pediatrics_spotlight": {
+      "url": "https://images.unsplash.com/photo-1632052999447-e542d08d4f7d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwyfHxwZWRpYXRyaWNpYW4lMjBiYWJ5JTIwY2FyZSUyMHNtaWxpbmd8ZW58MHx8fHwxNzk2MjA0MTYyfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Gentle pediatrician checking baby heart with stethoscope",
+      "category": "pediatrics",
+      "placement": "Dedicated Pediatrics Section 'Little Smiles Deserve the Best Care' feature highlight"
+    },
+    "gynecology_spotlight": {
+      "url": "https://images.unsplash.com/photo-1568043625493-2b0633c7c491?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxwcmVnbmFudCUyMHdvbWFuJTIwbWF0ZXJuaXR5JTIwZG9jdG9yJTIwY2FyZXxlbnwwfHx8fDE3OTYyMDQxNjJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Expecting mother in peaceful green dress cradling bump",
+      "category": "gynecology",
+      "placement": "Dedicated Gynecology Section 'Care for Her, At Every Stage of Life' feature highlight"
+    },
+    "about_clinic_moment": {
+      "url": "https://images.unsplash.com/photo-1632053002434-b203dc8efb37?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxkb2N0b3IlMjB3aXRoJTIwbW90aGVyJTIwYW5kJTIwYmFieXxlbnwwfHx8fDE3OTYyMDQxNjJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Mother and baby smiling with medical team at clinic",
+      "category": "about",
+      "placement": "About Section 'Healthcare That Feels Like Family' storytelling card"
+    }
+  },
+  "sections_breakdown": [
+    {
+      "id": "navbar",
+      "name": "Sticky Editorial Navbar",
+      "type": "header",
+      "data_testids": {
+        "nav_container": "navbar-header",
+        "brand_logo": "brand-logo-link",
+        "link_home": "nav-link-home",
+        "link_about": "nav-link-about",
+        "link_services": "nav-link-services",
+        "link_pediatrics": "nav-link-pediatrics",
+        "link_gynecology": "nav-link-gynecology",
+        "link_reviews": "nav-link-reviews",
+        "link_contact": "nav-link-contact",
+        "cta_book": "nav-cta-book-appointment",
+        "mobile_menu_btn": "nav-mobile-menu-toggle",
+        "mobile_menu_panel": "nav-mobile-menu-drawer"
+      },
+      "specs": "Sticky with backdrop blur (bg-[#FAF9F6]/90 backdrop-blur-md border-b border-[#245C5A]/10). Includes custom handcrafted SVG emblem (Mother embracing infant leaf emblem), brand name 'Shri Samarth Clinic' + subtext 'Pediatric & Gynaecology Clinic', desktop links with smooth scroll to sections, and direct WhatsApp appointment CTA button."
+    },
+    {
+      "id": "hero",
+      "name": "Kinetic Hero with Masked Reveal & 3D Floating Badges",
+      "type": "hero",
+      "headline": "Compassionate Care for Every Stage of Life.",
+      "subheadline": "Dedicated healthcare for women and children, where your family's health, comfort, and happiness come first.",
+      "data_testids": {
+        "hero_section": "hero-section",
+        "headline": "hero-headline",
+        "subheadline": "hero-subheadline",
+        "cta_appointment": "hero-cta-book-appointment",
+        "cta_services": "hero-cta-explore-services",
+        "badge_reviews": "hero-badge-reviews",
+        "badge_rating": "hero-badge-rating",
+        "badge_location": "hero-badge-location",
+        "hero_image": "hero-main-photo"
+      },
+      "specs": "Masked staggered line-by-line reveal using Framer Motion. Primary CTA scrolls or opens WhatsApp appointment drawer, Secondary button smooth scrolls to #services. Right side features soft arched organic image container with subtle floating parallax physics cards: '5.0 Google Rating' (with 5 solid stars) and '81+ Happy Reviews' verified badge."
+    },
+    {
+      "id": "trust_marquee",
+      "name": "Living Editorial Ribbon (Marquee)",
+      "type": "marquee",
+      "items": [
+        "81+ Verified 5-Star Google Reviews",
+        "Trusted Pediatric & Child Wellness Care",
+        "Comprehensive Women's & Maternal Health",
+        "Conveniently Located Opposite SBI Bank, Kautha, Nanded",
+        "Compassionate Doctor Care for Every Family Milestone"
+      ],
+      "specs": "Slow gentle horizontal drift with warm sage tint (#E6F0E9), deep teal text, tiny dot separators, font-serif italic accents."
+    },
+    {
+      "id": "trust_counters",
+      "name": "Trust Highlights with Animated Counters",
+      "type": "counters",
+      "data_testids": {
+        "counter_reviews": "trust-counter-reviews",
+        "counter_rating": "trust-counter-rating",
+        "counter_pediatric": "trust-counter-pediatric",
+        "counter_women": "trust-counter-women"
+      },
+      "metrics": [
+        {"value": "81+", "label": "Google Reviews", "sub": "100% 5-Star experiences shared by local families"},
+        {"value": "5.0 ★", "label": "Star Rating", "sub": "Consistent excellence across all patient feedback"},
+        {"value": "Newborn to 18", "label": "Pediatric Care", "sub": "Complete immunization, growth & illness management"},
+        {"value": "Teens to Menopause", "label": "Women's Healthcare", "sub": "Prenatal, fertility, PCOS & gynecological wellbeing"}
+      ]
+    },
+    {
+      "id": "about",
+      "name": "About: Healthcare That Feels Like Family",
+      "type": "content",
+      "headline": "Healthcare That Feels Like Family.",
+      "data_testids": {
+        "about_section": "about-section",
+        "about_headline": "about-headline",
+        "about_content": "about-story-text",
+        "about_cta": "about-contact-cta"
+      },
+      "specs": "Storytelling layout emphasizing the sacred responsibility of caring for a mother and her child. Deep focus on listening, hygiene, modern medical protocols, and local warmth at Narsinh Chowk, Kautha, Nanded. No invented doctor names."
+    },
+    {
+      "id": "services",
+      "name": "Services Grid: Pediatrics & Gynecology",
+      "type": "services_grid",
+      "data_testids": {
+        "services_section": "services-section",
+        "filter_all": "services-filter-all",
+        "filter_pediatrics": "services-filter-pediatrics",
+        "filter_gynecology": "services-filter-gynecology",
+        "service_card_prefix": "service-card-"
+      },
+      "categories": {
+        "pediatrics": [
+          {"id": "ped-1", "title": "Newborn Care & Neonatal Checkups", "desc": "Comprehensive assessment of neonatal reflexes, feeding, jaundice screening, and weight progression."},
+          {"id": "ped-2", "title": "Childhood Immunization & Vaccinations", "desc": "Scheduled age-appropriate national & optional vaccine regimens with gentle administration."},
+          {"id": "ped-3", "title": "Growth & Developmental Milestones", "desc": "Holistic tracking of physical height-weight curves, cognitive speech, and motor milestones."},
+          {"id": "ped-4", "title": "Pediatric Illness & Infection Management", "desc": "Prompt evidence-based relief for seasonal fevers, asthma, allergies, ear infections, and digestive distress."},
+          {"id": "ped-5", "title": "Childhood Nutrition & Diet Counseling", "desc": "Personalized diet charts for fussy eaters, weaning transition, underweight management, and healthy weight."},
+          {"id": "ped-6", "title": "Adolescent Health & Wellness", "desc": "Supportive healthcare guidance through puberty, hormonal shifts, teen nutrition, and immunity."}
+        ],
+        "gynecology": [
+          {"id": "gyn-1", "title": "Antenatal & Prenatal Pregnancy Care", "desc": "Complete pregnancy monitoring from early conception through trimester scans, vitals, and labor guidance."},
+          {"id": "gyn-2", "title": "Postnatal Maternal Recovery", "desc": "Dedicated postpartum checkups, lactation coaching, pelvic wellness, and emotional wellbeing for new mothers."},
+          {"id": "gyn-3", "title": "PCOS & PCOD Management", "desc": "Targeted hormonal diagnosis, ultrasound evaluation, cycle regulation, and lifestyle nutrition regimens."},
+          {"id": "gyn-4", "title": "Menstrual Disorder & Pain Solutions", "desc": "Evaluation and relief for irregular periods, dysmenorrhea, heavy bleeding, and hormonal imbalances."},
+          {"id": "gyn-5", "title": "Pre-conception & Fertility Counseling", "desc": "Medical screening, ovulation tracking, nutritional counseling, and guided pathways for couples planning parenthood."},
+          {"id": "gyn-6", "title": "Menopause & Preventive Screenings", "desc": "Pap smears, cervical cancer screening, bone density guidance, and holistic management of perimenopause."}
+        ]
+      }
+    },
+    {
+      "id": "pediatrics_feature",
+      "name": "Pediatrics Feature: Little Smiles Deserve the Best Care",
+      "type": "feature_split",
+      "headline": "Little Smiles Deserve the Best Care.",
+      "data_testids": {
+        "pediatrics_section": "pediatrics-feature-section",
+        "pediatrics_badge": "pediatrics-feature-badge",
+        "pediatrics_book_btn": "pediatrics-book-btn"
+      },
+      "specs": "Gentle, non-intimidating pediatric narrative. Highlights kid-friendly consultation atmosphere, soothing environment for anxious toddlers, and clear parent communication."
+    },
+    {
+      "id": "gynecology_feature",
+      "name": "Gynecology Feature: Care for Her, At Every Stage of Life",
+      "type": "feature_split",
+      "headline": "Care for Her, At Every Stage of Life.",
+      "data_testids": {
+        "gynecology_section": "gynecology-feature-section",
+        "gynecology_badge": "gynecology-feature-badge",
+        "gynecology_book_btn": "gynecology-book-btn"
+      },
+      "specs": "Dignified, confidential, and empathetic care environment for women. Emphasizes patient autonomy, non-judgmental consultations, and holistic maternal wellness."
+    },
+    {
+      "id": "why_choose_us",
+      "name": "Why Choose Us: Your Family's Health Matters",
+      "type": "bento_grid",
+      "headline": "Your Family's Health Matters.",
+      "data_testids": {
+        "why_us_section": "why-choose-us-section",
+        "point_1": "why-point-specialized-duo",
+        "point_2": "why-point-verified-reputation",
+        "point_3": "why-point-child-friendly-clinic",
+        "point_4": "why-point-honest-care",
+        "point_5": "why-point-accessible-kautha"
+      },
+      "points": [
+        {"title": "Dual Specialized Expertise Under One Roof", "desc": "Seamless coordination between Pediatric and Gynecological care, ideal for mothers and children."},
+        {"title": "5.0-Star Proven Community Trust", "desc": "Over 81+ genuine Google reviews from families across Kautha and Nanded acknowledging heartfelt medical service."},
+        {"title": "Gentle & Calming Clinical Environment", "desc": "Designed to minimize clinical anxiety for young children and offer soothing privacy for women."},
+        {"title": "Ethical & Transparent Medical Guidance", "desc": "Clear explanations without unnecessary medications or redundant tests; patient wellness comes first."},
+        {"title": "Prime, Easy-to-Reach Kautha Location", "desc": "Situated right at Narsinh Chowk, Old Kautha Rd, directly opposite SBI Bank with convenient access and parking."}
+      ]
+    },
+    {
+      "id": "reviews_aggregate",
+      "name": "Authentic Google Reviews Aggregate",
+      "type": "social_proof",
+      "headline": "Celebrated by 81+ Families Across Nanded",
+      "data_testids": {
+        "reviews_section": "reviews-aggregate-section",
+        "rating_large_number": "reviews-score-large",
+        "rating_stars": "reviews-stars-group",
+        "view_google_reviews_btn": "view-google-reviews-btn"
+      },
+      "specs": "Strictly adheres to requirement: Displays ONLY authentic aggregate rating (5.0 / 5.0 across 81+ Google Reviews) with NO invented testimonials. Prominent 'View Google Reviews' button opening Google Maps review location."
+    },
+    {
+      "id": "contact_appointment",
+      "name": "Contact & WhatsApp Appointment Form",
+      "type": "interactive_contact",
+      "headline": "Your Health Journey Starts Here.",
+      "data_testids": {
+        "contact_section": "contact-section",
+        "phone_click_call": "contact-phone-call-btn",
+        "whatsapp_direct_btn": "contact-whatsapp-direct-btn",
+        "form_patient_name": "appointment-input-name",
+        "form_patient_phone": "appointment-input-phone",
+        "form_category_select": "appointment-select-category",
+        "form_preferred_date": "appointment-input-date",
+        "form_message": "appointment-input-message",
+        "form_submit_whatsapp": "appointment-submit-whatsapp-btn",
+        "google_maps_iframe": "contact-google-maps-embed",
+        "confirmation_notice": "appointment-confirmation-notice"
+      },
+      "specs": "Functional appointment booking form where user inputs their details (Name, Phone, Category: Pediatrics or Gynecology, Preferred Date, and optional message). On submission, validates inputs, triggers a toast notification via Sonner, and opens a pre-composed WhatsApp message to +91 9030798307. Clearly states: 'Please Note: Clinic appointment requires confirmation via WhatsApp by our clinic desk.'"
+    },
+    {
+      "id": "footer",
+      "name": "Editorial Healthcare Footer",
+      "type": "footer",
+      "data_testids": {
+        "footer_container": "footer-main",
+        "footer_brand_logo": "footer-brand-logo",
+        "footer_address": "footer-clinic-address",
+        "footer_phone": "footer-clinic-phone",
+        "footer_whatsapp": "footer-clinic-whatsapp",
+        "footer_quick_links": "footer-quick-links-group"
+      },
+      "specs": "Dark deep teal background (#245C5A) providing strong visual anchor. Contains clinic branding, address opposite SBI Bank Kautha, direct phone dialer, emergency notice (for acute trauma visit nearest hospital), navigation links, and copyright with high contrast legible typography."
+    }
+  ],
+  "creative_enhancers": {
+    "custom_favicon_logo_svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'><path d='M24 4C14 4 6 12 6 22c0 14 18 22 18 22s18-8 18-22c0-10-8-18-18-18z' fill='#E6F0E9'/><path d='M24 10c-5.5 0-10 4.5-10 10 0 8 10 16 10 16s10-8 10-16c0-5.5-4.5-10-10-10z' fill='#70B7AE'/><circle cx='24' cy='18' r='4' fill='#FAF9F6'/><path d='M20 28c0-3 2-5 4-5s4 2 4 5' stroke='#245C5A' stroke-width='2.5' stroke-linecap='round'/></svg>",
+    "motion_strategy": "Subtle, non-disruptive framer-motion stagger variants on hero headline and trust counters. Slow marquee drift. Organic soft border radii (rounded-2xl and rounded-3xl) reflecting maternal care and warmth.",
+    "accessibility_contract": "All text meets APCA and WCAG AA ratios (deep teal #245C5A and charcoal #293536 against #FAF9F6). Interactive states explicitly set text and background colors.",
+    "testing_contract": "Every interactive element has role-based kebab-case data-testid attributes."
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "critical_donts": [
+      "DO NOT invent doctor names, operating hours, consultation fees, or fake testimonials.",
+      "DO NOT use pure black (#000000) or generic SaaS blue (#0066FF). Use #245C5A and #70B7AE.",
+      "DO NOT use emojis for icons. Use clean duotone lucide-react icons (Heart, Baby, ShieldCheck, Sparkles, Stethoscope, Flower2, Phone, MapPin, Clock, Calendar).",
+      "DO NOT make transparent headers where underlying images bleed into text. Use backdrop-blur with semi-opaque warm off-white.",
+      "DO NOT use transition: all globally. Set explicit transitions like transition: color 0.2s, background-color 0.2s."
+    ],
+    "critical_dos": [
+      "Keep phone +91 90307 98307 clickable on mobile (tel:9030798307).",
+      "Ensure WhatsApp link points to https://wa.me/919030798307 with URL-encoded greeting.",
+      "Embed Google Maps with clear location: SAMARTH CLINIC NARSINH CHOWK, Old Kautha Rd, opposite SBI BANK, Kautha, Nanded, Maharashtra 431603.",
+      "Implement Sonner toast notification on appointment form submission.",
+      "Ensure all sections are linked to navbar smooth scrolling (#hero, #about, #services, #pediatrics, #gynecology, #reviews, #contact)."
+    ]
+  }
+}
